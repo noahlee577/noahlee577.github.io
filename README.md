@@ -1,35 +1,27 @@
+# noahlee577.github.io
 
-#### Personal webpage of Myung Chang Lee (Noah Lee)
+Personal website of Myung Chang Lee (Noah Lee), served by GitHub Pages.
 
+## Structure
 
+- `index.html`: the whole page (content lives here)
+- `assets/css/site.css`: all styles, with a fluid type scale defined in `:root`
+- `assets/js/site.js`: scroll reveal, header/parallax effects, counters, figure dialogs, contact form
+- `assets/images/`: hero photo, portrait, research figures (`work/`), favicons (`icons/`)
 
--------------------------------------------------------------------------------------------------------
+No build step and no dependencies. Open `index.html` in a browser to preview.
 
+## Editing notes
 
-SOURCES AND CREDITS:
+- **Scroll animations:** add `data-reveal` to any element (`data-reveal="left"` / `"right"` for side entrances).
+  Put `data-stagger` on a parent to reveal its children one after another.
+- **Counters:** `<span data-count="123">123</span>` counts up when scrolled into view.
+- **Publications:** items with class `pub--extra` stay hidden until "Show all" is clicked.
+- **Contact form:** posts to the Google Form `Contact Noah!`. Field names are the form's `entry.*` IDs;
+  renaming questions in Google Forms is safe, but deleting/recreating a question changes its ID.
+- **Images:** strip location metadata before adding photos (resize and re-save with Pillow, for example).
 
-Website Template:
- - Ceevee by Styleshout (https://www.styleshout.com/)
+## Credits
 
-Fonts:
- - Inter Font (https://fonts.google.com/specimen/Inter)
- - IBM Plex Serif Font (https://fonts.google.com/specimen/IBM+Plex+Serif)
-
-Icons:
- - Boxicons (https://boxicons.com/)
- - FontAwesome (https://fontawesome.com/)
-
-Stock Photos and Graphics:
- - Unsplash.com (https://unsplash.com/)
- 
-Javascript Files:
- - Rellax.js (https://dixonandmoe.com/rellax/)
- - Swiper (https://swiperjs.com/)
- - Jump.js (https://github.com/callmecavs/jump.js)
- - Prism.js (https://prismjs.com/)
- - Basic Lightbox (https://basiclightbox.electerious.com/)
- - MailtoUI (https://mailtoui.com/)
-
-
-
-
+- Fonts: [Inter](https://fonts.google.com/specimen/Inter) and [IBM Plex Serif](https://fonts.google.com/specimen/IBM+Plex+Serif)
+- Earlier versions were based on the Ceevee template by [StyleShout](https://www.styleshout.com/)

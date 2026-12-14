@@ -1,0 +1,3 @@
+# Local-only files: GitHub Pages publishes everything committed
+_private/
+.claude/
