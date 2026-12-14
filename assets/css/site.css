@@ -412,7 +412,7 @@ mark { background: linear-gradient(transparent 58%, var(--accent-soft) 58%); col
 @media (max-width: 560px) { .pub { grid-template-columns: 1fr; gap: .25rem; } .pub__year { font-size: var(--fs-sm); } }
 
 /* ---------- Skills ---------- */
-.skills { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1.25rem; }
+.skills { display: grid; grid-template-columns: repeat(2, 1fr); gap: 1.25rem; }
 .skill-group { padding: 1.6rem; border-radius: var(--radius-lg); background: #fff; border: 1px solid var(--line); }
 .skill-group h3 { font-size: var(--fs-md); font-weight: 600; margin-bottom: 1rem; }
 .pill-list { display: flex; flex-wrap: wrap; gap: .45rem; }
