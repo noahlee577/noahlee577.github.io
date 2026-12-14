@@ -122,7 +122,7 @@
     toggle.addEventListener("click", function () { setMenu(!root.classList.contains("nav-open")); });
     navLinks.forEach(function (a) { a.addEventListener("click", function () { setMenu(false); }); });
     doc.addEventListener("keydown", function (e) { if (e.key === "Escape") setMenu(false); });
-    window.matchMedia("(min-width: 861px)").addEventListener("change", function (m) { if (m.matches) setMenu(false); });
+    window.matchMedia("(min-width: 1001px)").addEventListener("change", function (m) { if (m.matches) setMenu(false); });
   }
 
   /* ---------- Figure dialogs ---------- */
