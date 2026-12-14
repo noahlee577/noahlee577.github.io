@@ -22,7 +22,7 @@
 
   /* Type */
   --font-sans: "Inter", system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
-  --font-serif: "IBM Plex Serif", Georgia, "Times New Roman", serif;
+  --font-serif: "Fraunces", Georgia, "Times New Roman", serif;
   --fs-xs: 0.8125rem;
   --fs-sm: 0.9375rem;
   --fs-base: clamp(1rem, 0.97rem + 0.15vw, 1.0625rem);
@@ -60,6 +60,9 @@ img { display: block; max-width: 100%; height: auto; }
 a { color: var(--accent-ink); text-underline-offset: 3px; text-decoration-thickness: 1px; }
 a:hover { color: var(--accent); }
 h1, h2, h3 { color: var(--ink); line-height: 1.15; margin: 0; font-weight: 600; }
+/* Fraunces: rounded "soft" serifs, no quirky (wonky) letterforms */
+.hero__title, .section-title, .work__title, .lightbox__text h3, .acc summary, .brand__mark,
+.stats__grid strong, .pub__year, .now-card__index { font-variation-settings: "SOFT" 100, "WONK" 0; font-optical-sizing: auto; }
 p, ul, ol { margin: 0; }
 ul, ol { padding: 0; list-style: none; }
 button { font: inherit; color: inherit; cursor: pointer; }
@@ -392,6 +395,8 @@ mark { background: linear-gradient(transparent 58%, var(--accent-soft) 58%); col
 .pub__venue strong { color: var(--ink); }
 .js .pub--extra { display: none; }
 .js .pubs.is-expanded .pub--extra { display: grid; }
+.peer-review { margin-top: 1.75rem; padding: 1rem 1.25rem; border-radius: var(--radius); background: var(--bg-alt); font-size: var(--fs-sm); line-height: 1.6; }
+.peer-review .label { display: inline; margin: 0 .6rem 0 0; color: var(--accent-ink); }
 .pubs__more { margin-top: 2rem; display: flex; justify-content: center; }
 .pubs__more .icon { transition: transform .3s var(--ease); }
 .pubs__more [aria-expanded="true"] .icon { transform: rotate(45deg); }
